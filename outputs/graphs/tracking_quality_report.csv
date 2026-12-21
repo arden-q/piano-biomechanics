@@ -1,0 +1,3 @@
+landmark,samples,first_frame,last_frame,missing_frames,suspicious_measurements,speed_warning_threshold_px_s
+wrist,352,22,373,0,4,1538.4081771584915
+pinky_mcp,352,22,373,0,2,1918.0392871570127

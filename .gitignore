@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+archive/
+data/raw/
+data/processed/audio/*.wav
+outputs/videos/
+models/
