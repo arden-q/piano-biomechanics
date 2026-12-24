@@ -19,8 +19,6 @@ Tracking coverage was approximately 99.6% in both conditions. All 21 octave atta
 - `data/processed/` — Wrist tracking coordinate CSVs, manually marked playing intervals, verified onset timestamps (`chopin_final_onsets.csv`), onset verification logs, and summary datasets.
 - `outputs/` — Final summary figures (`figure1_wrist_speed_paired.png`, `figure2_rms_differences.png`).
 - `outputs/graphs/` — Onset diagnostic plots documenting the four manually verified borderline attacks (`A08`, `B05`, `B07`, `B09`).
-
-
 ## AI Disclosure
 I designed the experiment, collected the raw data, chose the primary kinematic and acoustic metrics, performed the manual onset verification, and wrote the final interpretations. I used Google Gemini to help write and debug the Python scripts for data processing, statistical analysis, and figure generation, as well as to assist with the statistical formulas and the editing and formatting of this paper.
 ```[cite: 1, 2]
