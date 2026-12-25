@@ -15,12 +15,12 @@ All 21 attacks per trial were averaged into one trial mean before pairing to avo
 - `src/` - Python scripts for kinematics, RMS stats, figures, and onset checks.
 - `data/processed/` - Wrist coordinate CSVs, playing intervals, verified onsets (`chopin_final_onsets.csv`), and summary tables.
 - `outputs/` - Final figures (`figure1_wrist_speed_paired.png`, `figure2_rms_differences.png`), the four manually verified onset diagnostic plots (`A08`, `B05`, `B07`, `B09`), and early test/check plots.
-- `outputs/videos/` - Sample MediaPipe-tracked videos:
-  - `chopin_A01_tracked.mp4` & `chopin_B01_tracked.mp4`: Representative matched pair comparing Condition A (natural wrist) vs. Condition B (stiffened wrist).
-  - `chopin_A08_tracked.mp4` & `chopin_B08_tracked.mp4`: The only pair where Condition B had higher RMS amplitude (-0.426 dB); A08 also contains one of the four manually verified borderline attacks.
+- `samples/` - Sample MediaPipe-tracked videos and matching `.wav` audio files:
+  - `chopin_A01_tracked.mp4`, `chopin_A01.wav`, `chopin_B01_tracked.mp4`, & `chopin_B01.wav`: Representative matched pair comparing Condition A (natural wrist) vs. Condition B (stiffened wrist).
+  - `chopin_A08_tracked.mp4`, `chopin_A08.wav`, `chopin_B08_tracked.mp4`, & `chopin_B08.wav`: The only pair where Condition B had higher RMS amplitude (-0.426 dB); A08 also contains one of the four manually verified borderline attacks.
 
 ## Raw Data
-Raw `.mp4` recordings with audio and the remaining tracked videos are left out of GitHub because of file size limits and are stored locally.
+Raw `.mp4` recordings with audio and the remaining tracked videos and `.wav` audio files are left out of GitHub because of file size limits and are stored locally.
 
 ## AI Disclosure
 I designed the experiment, collected the raw data, chose the primary kinematic and acoustic metrics, performed the manual onset verification, and wrote the final interpretations. I used Google Gemini and ChatGPT to help write and debug the Python scripts for data processing, statistical analysis, and figure generation, as well as to assist with the statistical formulas and the editing and formatting of this paper.
