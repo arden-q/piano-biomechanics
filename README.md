@@ -24,6 +24,3 @@ Raw `.wav` and `.mp4` recordings and the remaining tracked videos are left out o
 
 ## AI Disclosure
 I designed the experiment, collected the raw data, chose the primary kinematic and acoustic metrics, performed the manual onset verification, and wrote the final interpretations. I used Google Gemini to help write and debug the Python scripts for data processing, statistical analysis, and figure generation, as well as to assist with the statistical formulas and the editing and formatting of this paper.
-git add README.md
-git commit -m "Update README with sample tracked videos"
-git push
