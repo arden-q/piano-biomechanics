@@ -20,7 +20,7 @@ All 21 attacks per trial were averaged into one trial mean before pairing to avo
   - `chopin_A08_tracked.mp4` & `chopin_B08_tracked.mp4`: The only pair where Condition B had higher RMS amplitude (-0.426 dB); A08 also contains one of the four manually verified borderline attacks.
 
 ## Raw Data
-Raw `.wav` and `.mp4` recordings and the remaining tracked videos are left out of GitHub because of file size limits and stored locally.
+Raw `.mp4` recordings with audio and the remaining tracked videos are left out of GitHub because of file size limits and are stored locally.
 
 ## AI Disclosure
-I designed the experiment, collected the raw data, chose the primary kinematic and acoustic metrics, performed the manual onset verification, and wrote the final interpretations. I used Google Gemini to help write and debug the Python scripts for data processing, statistical analysis, and figure generation, as well as to assist with the statistical formulas and the editing and formatting of this paper.
+I designed the experiment, collected the raw data, chose the primary kinematic and acoustic metrics, performed the manual onset verification, and wrote the final interpretations. I used Google Gemini and ChatGPT to help write and debug the Python scripts for data processing, statistical analysis, and figure generation, as well as to assist with the statistical formulas and the editing and formatting of this paper.
